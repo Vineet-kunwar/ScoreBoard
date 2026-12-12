@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: Arial, sans-serif;
+        }
+
+        body {
+          min-height: 100vh;
+          background: #f4f7fb;
+          color: #222;
+        }
+
+        .container {
+          width: 90%;
+          max-width: 1100px;
+          margin: 60px auto;
+        }
+
+        .contact-wrapper {
+          display: grid;
+          grid-template-columns: 1fr 1.5fr;
+          background: #fff;
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Left Section */
+        .contact-info {
+          background: #2563eb;
+          color: white;
+          padding: 50px 40px;
+        }
+
+        .contact-info h1 {
+          font-size: 36px;
+          margin-bottom: 20px;
+        }
+
+        .contact-info p {
+          line-height: 1.7;
+          color: #dbeafe;
+          margin-bottom: 35px;
+        }
+
+        .info-item {
+          display: flex;
+          align-items: flex-start;
+          gap: 15px;
+          margin-bottom: 25px;
+        }
+
+        .icon {
+          width: 40px;
+          height: 40px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: rgba(255, 255, 255, 0.15);
+          border-radius: 50%;
+          font-size: 18px;
+        }
+
+        .info-item h3 {
+          font-size: 16px;
+          margin-bottom: 5px;
+        }
+
+        .info-item span {
+          color: #dbeafe;
+          font-size: 14px;
+        }
+
+        /* Form Section */
+        .contact-form {
+          padding: 50px 45px;
+        }
+
+        .contact-form h2 {
+          font-size: 30px;
+          margin-bottom: 10px;
+          color: #111827;
+        }
+
+        .contact-form > p {
+          color: #6b7280;
+          margin-bottom: 30px;
+        }
+
+        .form-group {
+          margin-bottom: 20px;
+        }
+
+        .form-row {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 20px;
+        }
+
+        label {
+          display: block;
+          margin-bottom: 8px;
+          font-size: 14px;
+          font-weight: bold;
+          color: #374151;
+        }
+
+        input,
+        textarea {
+          width: 100%;
+          padding: 13px 15px;
+          border: 1px solid #d1d5db;
+          border-radius: 8px;
+          outline: none;
+          font-size: 15px;
+          transition: 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+          border-color: #2563eb;
+          box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        textarea {
+          height: 140px;
+          resize: vertical;
+        }
+
+        button {
+          width: 100%;
+          padding: 14px;
+          border: none;
+          border-radius: 8px;
+          background: #2563eb;
+          color: white;
+          font-size: 16px;
+          font-weight: bold;
+          cursor: pointer;
+          transition: 0.3s;
+        }
+
+        button:hover {
+          background: #1d4ed8;
+          transform: translateY(-1px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+          .container {
+            width: 95%;
+            margin: 30px auto;
+          }
+
+          .contact-wrapper {
+            grid-template-columns: 1fr;
+          }
+
+          .contact-info,
+          .contact-form {
+            padding: 35px 25px;
+          }
+
+          .form-row {
+            grid-template-columns: 1fr;
+            gap: 0;
+          }
+
+          .contact-info h1 {
+            font-size: 30px;
+          }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="contact-wrapper">
+
+        <!-- Contact Information -->
+        <section class="contact-info">
+            <h1>Let's Talk</h1>
+            <p>
+                Have a question, feedback, or just want to say hello?
+                We'd love to hear from you. Send us a message and we'll
+                get back to you as soon as possible.
+            </p>
+
+            <div class="info-item">
+                <div class="icon">📍</div>
+                <div>
+                    <h3>Address</h3>
+                    <span>123 Main Street, New Delhi, NY 10001</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">📧</div>
+                <div>
+                    <h3>Email</h3>
+                    <span>helpdesk@example.com</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">📞</div>
+                <div>
+                    <h3>Phone</h3>
+                    <span>+91 8980876543</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">🕐</div>
+                <div>
+                    <h3>Working Hours</h3>
+                    <span>Monday - Friday, 9:00 AM - 6:00 PM</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form">
+            <h2>Contact Us</h2>
+            <p>Fill out the form below and we'll be in touch.</p>
+
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter Name"
+                                required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                                type="email"
+                                id="email"
+                                placeholder="email@gmail.com"
+                                required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input
+                            type="text"
+                            id="subject"
+                            placeholder="How can we help?"
+                            required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                            id="message"
+                            placeholder="Write your message here..."
+                            required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>

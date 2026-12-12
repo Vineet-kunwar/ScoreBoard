@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.thymeleaf.org ">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScoreBoard | Student Result Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">🎓</span>
+            <span>Score<span>Board</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a th:href="@{/home}" class="active">Home</a>
+            <a th:href="@{/view-result}">View Result</a>
+            <a th:href="@{/admin/add-result}">Add Result</a>
+            <a th:href="@{/contact}">Contact Us</a>
+
+            <div class="nav-buttons">
+                <a th:href="@{/login}" class="login-btn">Login</a>
+                <a href="#results" class="get-started">Get Started</a>
+                <a class="text-grey-700 hover:text-blue-600 font:medium" th:text="${name}"></a>
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                ✓ Your academic progress, simplified
+            </span>
+
+            <h1>
+                Your Scores.
+                <span>Your Progress.</span>
+                Your Future.
+            </h1>
+
+            <p>
+                Check your academic scores, track your performance,
+                and stay on top of your progress — all in one simple place.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#results" class="primary-btn">
+                    Check My Scores →
+                </a>
+
+                <a href="#how-it-works" class="secondary-btn">
+                    Learn More
+                </a>
+            </div>
+
+            <div class="trust-text">
+                🔒 Secure &nbsp; • &nbsp; 📊 Easy to understand &nbsp; • &nbsp; 🎓 Student friendly
+            </div>
+
+        </div>
+
+
+        <!-- DASHBOARD MOCKUP -->
+
+        <div class="dashboard-wrapper">
+
+            <div class="result-notification">
+                ✓ Result Updated
+            </div>
+
+            <div class="dashboard">
+
+                <div class="dashboard-header">
+
+                    <div>
+                        <small>Welcome back,</small>
+                        <h3>Arjun Sharma 👋</h3>
+                        <p>Class 12 • Science</p>
+                    </div>
+
+                    <div class="profile">
+                        AS
+                    </div>
+
+                </div>
+
+
+                <div class="stats-row">
+
+                    <div class="stat-card">
+                        <small>Overall Percentage</small>
+                        <strong>88.6%</strong>
+                        <span class="success">Excellent</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <small>Grade</small>
+                        <strong>A+</strong>
+                        <span class="success">Great work!</span>
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-grid">
+
+                    <div class="subject-card">
+
+                        <h4>Subject-wise Marks</h4>
+
+                        <div class="subject">
+                            <div>
+                                <span>Mathematics</span>
+                                <b>87/100</b>
+                            </div>
+                            <div class="progress">
+                                <span style="width:87%"></span>
+                            </div>
+                        </div>
+
+                        <div class="subject">
+                            <div>
+                                <span>Physics</span>
+                                <b>81/100</b>
+                            </div>
+                            <div class="progress">
+                                <span style="width:81%"></span>
+                            </div>
+                        </div>
+
+                        <div class="subject">
+                            <div>
+                                <span>Computer Science</span>
+                                <b>94/100</b>
+                            </div>
+                            <div class="progress">
+                                <span style="width:94%"></span>
+                            </div>
+                        </div>
+
+                        <div class="subject">
+                            <div>
+                                <span>English</span>
+                                <b>78/100</b>
+                            </div>
+                            <div class="progress">
+                                <span style="width:78%"></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="performance-card">
+
+                        <h4>Performance</h4>
+
+                        <div class="chart">
+                            <div style="height:45%"></div>
+                            <div style="height:60%"></div>
+                            <div style="height:55%"></div>
+                            <div style="height:75%"></div>
+                            <div style="height:90%"></div>
+                        </div>
+
+                        <div class="chart-labels">
+                            <span>Jan</span>
+                            <span>Feb</span>
+                            <span>Mar</span>
+                            <span>Apr</span>
+                            <span>May</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="recent-result">
+
+                    <div>
+                        <small>Recent Result</small>
+                        <h4>Final Examination</h4>
+                        <p>May 15, 2026</p>
+                    </div>
+
+                    <div class="result-score">
+                        88.6%
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="section" id="how-it-works">
+
+    <div class="section-heading">
+        <span>Easy Steps</span>
+        <h2>Check Your Scores in Seconds</h2>
+        <p>Getting your academic results is simple.</p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon">🔐</div>
+            <h3>Login</h3>
+            <p>Sign in securely using your student account.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon">📅</div>
+            <h3>Select Exam</h3>
+            <p>Choose the exam, semester, or assessment you want to view.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon">📊</div>
+            <h3>View Results</h3>
+            <p>Instantly see your marks, grades, and overall performance.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCORE PREVIEW ================= -->
+
+<section class="section light-section" id="results">
+
+    <div class="section-heading">
+
+        <span>Demo Data</span>
+
+        <h2>Everything You Need to Know About Your Results</h2>
+
+        <p>
+            Understand your academic performance at a glance.
+        </p>
+
+    </div>
+
+
+    <div class="score-cards">
+
+        <div class="score-card">
+            <span>🏆</span>
+            <small>Overall Score</small>
+            <strong>443 / 500</strong>
+        </div>
+
+        <div class="score-card">
+            <span>％</span>
+            <small>Percentage</small>
+            <strong>88.6%</strong>
+        </div>
+
+        <div class="score-card">
+            <span>⭐</span>
+            <small>Grade</small>
+            <strong>A+</strong>
+        </div>
+
+        <div class="score-card">
+            <span>📈</span>
+            <small>Class Rank</small>
+            <strong>3 / 60</strong>
+        </div>
+
+        <div class="score-card">
+            <span>✓</span>
+            <small>Subjects Passed</small>
+            <strong>5 / 5</strong>
+        </div>
+
+        <div class="score-card">
+            <span>📅</span>
+            <small>Attendance</small>
+            <strong>95%</strong>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PERFORMANCE ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span>Analytics</span>
+
+        <h2>Understand Your Performance</h2>
+
+        <p>
+            Simple insights that help you understand your progress.
+        </p>
+
+    </div>
+
+
+    <div class="analytics">
+
+        <div class="analytics-card">
+
+            <h3>Subject-wise Performance</h3>
+
+            <div class="bars">
+
+                <div class="bar-item">
+                    <span>Maths</span>
+                    <div class="bar">
+                        <span style="height:87%"></span>
+                    </div>
+                    <b>87%</b>
+                </div>
+
+                <div class="bar-item">
+                    <span>Physics</span>
+                    <div class="bar">
+                        <span style="height:81%"></span>
+                    </div>
+                    <b>81%</b>
+                </div>
+
+                <div class="bar-item">
+                    <span>CS</span>
+                    <div class="bar">
+                        <span style="height:94%"></span>
+                    </div>
+                    <b>94%</b>
+                </div>
+
+                <div class="bar-item">
+                    <span>English</span>
+                    <div class="bar">
+                        <span style="height:78%"></span>
+                    </div>
+                    <b>78%</b>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="analytics-card">
+
+            <h3>Score Progression</h3>
+
+            <div class="line-chart">
+
+                <span class="point p1">60%</span>
+                <span class="point p2">72%</span>
+                <span class="point p3">80%</span>
+                <span class="point p4">88%</span>
+
+            </div>
+
+            <div class="chart-bottom">
+                <span>Unit 1</span>
+                <span>Unit 2</span>
+                <span>Mid Term</span>
+                <span>Final</span>
+            </div>
+
+        </div>
+
+
+        <div class="analytics-card insights">
+
+            <h3>Performance Insights</h3>
+
+            <div>
+                <small>Highest Subject</small>
+                <strong>Computer Science — 94%</strong>
+            </div>
+
+            <div>
+                <small>Lowest Subject</small>
+                <strong>English — 78%</strong>
+            </div>
+
+            <div>
+                <small>Average Score</small>
+                <strong>84.4%</strong>
+            </div>
+
+            <div>
+                <small>Previous Exam</small>
+                <strong class="success">+12.4%</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RECENT RESULTS ================= -->
+
+<section class="section light-section">
+
+    <div class="section-heading">
+
+        <span>Results</span>
+
+        <h2>Recent Results</h2>
+
+        <p>Your latest academic results in one place.</p>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+            <tr>
+                <th>Exam</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Obtained</th>
+                <th>Percentage</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+
+            <tbody>
+
+            <tr>
+                <td>Mathematics</td>
+                <td>15 May 2026</td>
+                <td>100</td>
+                <td>87</td>
+                <td>87%</td>
+                <td><span class="grade">A</span></td>
+                <td>
+                    <button>View Result</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td>15 May 2026</td>
+                <td>100</td>
+                <td>81</td>
+                <td>81%</td>
+                <td><span class="grade">A</span></td>
+                <td>
+                    <button>View Result</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Computer Science</td>
+                <td>15 May 2026</td>
+                <td>100</td>
+                <td>94</td>
+                <td>94%</td>
+                <td><span class="grade excellent">A+</span></td>
+                <td>
+                    <button>View Result</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td>15 May 2026</td>
+                <td>100</td>
+                <td>78</td>
+                <td>78%</td>
+                <td><span class="grade">B+</span></td>
+                <td>
+                    <button>View Result</button>
+                </td>
+            </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BENEFITS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span>Student Benefits</span>
+
+        <h2>Why Students Choose ScoreBoard</h2>
+
+    </div>
+
+
+    <div class="benefits">
+
+        <div class="benefit-card">
+            <div>⚡</div>
+            <h3>Fast & Simple</h3>
+            <p>Check your results without complicated navigation.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div>📁</div>
+            <h3>All Results in One Place</h3>
+            <p>Access your previous and current academic results easily.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div>📈</div>
+            <h3>Track Your Progress</h3>
+            <p>Understand how your performance changes over time.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div>🛡️</div>
+            <h3>Private & Secure</h3>
+            <p>Keep your academic information protected.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta" id="add-result">
+
+    <div>
+
+        <span>Ready to get started?</span>
+
+        <h2>Ready to Check Your Score?</h2>
+
+        <p>
+            Log in and see your latest academic results in seconds.
+        </p>
+
+        <a href="#results" class="cta-button">
+            Check My Scores →
+        </a>
+
+    </div>
+
+    <div class="cta-icon">
+        🎓
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">🎓</span>
+                Score<span>Board</span>
+            </a>
+
+            <p>
+                A simple way to track your academic journey.
+            </p>
+
+            <div class="socials">
+                <a href="#">f</a>
+                <a href="#">𝕏</a>
+                <a href="#">in</a>
+                <a href="#">▶</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Quick Links</h4>
+
+            <a th:href="@{/home}" class="active">Home</a>
+            <a th:href="@{/view-result}">View Result</a>
+            <a th:href="@{/admin/add-result}">Add Result</a>
+            <a th:href="@{/contact}">Contact Us</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Support</h4>
+
+            <a href="#">Help & Support</a>
+            <a href="#">About</a>
+            <a href="#">FAQs</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Legal</h4>
+
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+        © 2026 ScoreBoard. All rights reserved.
+    </div>
+
+</footer>
+
+
+<script>
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("show");
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
